@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&size=22&pause=1000&color=18181B&center=true&vCenter=true&width=520&lines=Frontend+Developer;UI%2FUX+Designer;Brand+Identity+Designer" alt="Frontend Developer, UI/UX Designer, Brand Identity Designer">
+  <img src="./assets/typing-neon.svg" width="100%" alt="Frontend Developer, UI/UX Designer, Brand Identity Designer">
 </p>
 
 I design brands and interfaces, then build them in code: fast, conversion-focused websites and internal business tools.
