@@ -1,9 +1,11 @@
 <p align="center">
-  <img src="./assets/banner.jpg" width="100%" alt="Hardika Pinanta - Designer and Frontend Developer">
+  <a href="https://titikrancangstudio.site">
+    <img src="./assets/banner.jpg" width="100%" alt="Dikxzy - Designer and Frontend Developer">
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Frontend+Developer;UI%2FUX+Designer;Brand+Identity+Designer" alt="Frontend Developer, UI/UX Designer, Brand Identity Designer">
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=520&lines=Frontend+Developer;UI%2FUX+Designer;Brand+Identity+Designer" alt="Frontend Developer, UI/UX Designer, Brand Identity Designer">
 </p>
 
 I design brands and interfaces, then build them in code: fast, conversion-focused websites and internal business tools.
@@ -13,7 +15,9 @@ I design brands and interfaces, then build them in code: fast, conversion-focuse
 ## Landing pages
 
 <p align="center">
-  <img src="./assets/landing-pages-showcase.svg" width="100%" alt="Landing pages: Gloria Transindo, Shift Transport Batam, Queen Trans Batam, Rentgowai, DRC Rentcar Batam, RW Transport, Castello Travel, Titik Rancang Studio, Meva Agency, Nima Academy, Kiky Beauty Studio, PT Putra Anambas Shipping">
+  <a href="https://titikrancangstudio.site">
+    <img src="./assets/landing-pages-showcase.svg" width="100%" alt="Landing pages: Gloria Transindo, Shift Transport Batam, Queen Trans Batam, Rentgowai, DRC Rentcar Batam, RW Transport, Castello Travel, Titik Rancang Studio, Meva Agency, Nima Academy, Kiky Beauty Studio, PT Putra Anambas Shipping">
+  </a>
 </p>
 
 ## Web apps and tools
@@ -32,7 +36,9 @@ A full-stack COGS calculator with PDF and Excel export. Built with Next.js, Tail
 ## Studios
 
 <p align="center">
-  <img src="./assets/studios-showcase.svg" width="100%" alt="Studios showcase: iLife Studio, Sticky Studio, Titik Rancang Studio">
+  <a href="https://titikrancangstudio.site">
+    <img src="./assets/studios-showcase.svg" width="100%" alt="Studios showcase: iLife Studio, Sticky Studio, Titik Rancang Studio">
+  </a>
 </p>
 
 ## Tools

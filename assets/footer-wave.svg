@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 96" width="100%" role="img" aria-label="Footer wave">
   <defs>
     <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#14213d" />
-      <stop offset="50%" stop-color="#2F81F7" />
-      <stop offset="100%" stop-color="#14213d" />
+      <stop offset="0%" stop-color="#27272a" />
+      <stop offset="50%" stop-color="#52525b" />
+      <stop offset="100%" stop-color="#27272a" />
     </linearGradient>
     <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0b132b" />
-      <stop offset="50%" stop-color="#14213d" />
-      <stop offset="100%" stop-color="#0b132b" />
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="50%" stop-color="#27272a" />
+      <stop offset="100%" stop-color="#18181b" />
     </linearGradient>
     <clipPath id="footerClip">
       <rect width="900" height="96" rx="14" />
     </clipPath>
     <style>
-      .foot { font: 600 12px/1 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #cbd5e1; letter-spacing: 0.5px; }
+      .foot { font: 600 12.5px/1 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #ffffff; letter-spacing: 0.4px; }
       @keyframes waveSlideA {
         0% { transform: translateX(0px); }
         100% { transform: translateX(-450px); }
@@ -28,8 +28,9 @@
     </style>
   </defs>
   <g clip-path="url(#footerClip)">
-    <path class="wa" d="M0 44 Q112 14 225 44 T450 44 T675 44 T900 44 T1125 44 T1350 44 L1350 96 L0 96 Z" fill="url(#waveGrad1)" opacity="0.55" />
-    <path class="wb" d="M0 54 Q112 28 225 54 T450 54 T675 54 T900 54 T1125 54 T1350 54 L1350 96 L0 96 Z" fill="url(#waveGrad2)" opacity="0.9" />
-    <text x="450" y="76" text-anchor="middle" class="foot">Crafted with code &amp; design · Dikxzy</text>
+    <rect width="900" height="96" fill="#18181b" />
+    <path class="wa" d="M0 44 Q112 14 225 44 T450 44 T675 44 T900 44 T1125 44 T1350 44 L1350 96 L0 96 Z" fill="url(#waveGrad1)" opacity="0.6" />
+    <path class="wb" d="M0 54 Q112 28 225 54 T450 54 T675 54 T900 54 T1125 54 T1350 54 L1350 96 L0 96 Z" fill="url(#waveGrad2)" opacity="0.95" />
+    <text x="450" y="76" text-anchor="middle" class="foot">Crafted with code &amp; design · Hardika Pinanta</text>
   </g>
 </svg>

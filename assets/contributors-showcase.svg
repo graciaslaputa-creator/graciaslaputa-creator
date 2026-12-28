@@ -1,18 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 124" width="100%" role="img" aria-label="Contributor: Dikxzy (@graciaslaputa-creator)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 124" width="100%" role="img" aria-label="Contributor: Hardika Pinanta (@graciaslaputa-creator)">
   <defs>
+    <linearGradient id="glassBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27272a" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#18181b" stop-opacity="0.96" />
+    </linearGradient>
+    <linearGradient id="glassSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.08" />
+    </linearGradient>
     <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#2F81F7" />
-      <stop offset="100%" stop-color="#38bdf8" />
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#a1a1aa" />
     </linearGradient>
     <style>
-      .card { fill: #0f172a; stroke: #1e3a5f; stroke-width: 1.2; }
-      .name { font: 700 16px/1.2 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #f8fafc; }
-      .handle { font: 500 12.5px/1.2 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; fill: #38bdf8; }
-      .role { font: 500 11.5px/1.2 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #94a3b8; }
-      .btn { font: 600 11.5px/1 'JetBrains Mono', ui-monospace, monospace; fill: #f8fafc; }
+      .card { fill: url(#glassBg); stroke: rgba(255,255,255,0.22); stroke-width: 1.2; }
+      .sheen { fill: url(#glassSheen); }
+      .name { font: 700 16px/1.2 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #ffffff; }
+      .handle { font: 500 12.5px/1.2 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #e4e4e7; }
+      .role { font: 500 11.5px/1.2 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #a1a1aa; }
+      .btn { font: 600 11.5px/1 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #ffffff; letter-spacing: 0.4px; }
       @keyframes borderGlow {
-        0%, 100% { stroke: #1e3a5f; }
-        50% { stroke: #2F81F7; }
+        0%, 100% { stroke: rgba(255,255,255,0.2); }
+        50% { stroke: rgba(255,255,255,0.55); }
       }
       @keyframes spinRing {
         from { transform: rotate(0deg); }
@@ -20,14 +30,14 @@
       }
       @keyframes pulseDot {
         0%, 100% { transform: scale(1); opacity: 1; }
-        50% { transform: scale(1.4); opacity: 0.55; }
+        50% { transform: scale(1.4); opacity: 0.5; }
       }
       @keyframes arrowNudge {
         0%, 100% { transform: translateX(0px); }
         50% { transform: translateX(4px); }
       }
-      @keyframes cellPulseA { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-      @keyframes cellPulseB { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+      @keyframes cellPulseA { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.95; } }
+      @keyframes cellPulseB { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.3; } }
       .card-anim { animation: borderGlow 4.5s ease-in-out infinite; }
       .ring { transform-origin: 54px 62px; animation: spinRing 10s linear infinite; }
       .dot-pulse { transform-origin: 75px 81px; animation: pulseDot 2s ease-in-out infinite; }
@@ -38,51 +48,53 @@
   </defs>
 
   <rect class="card card-anim" x="2" y="6" width="896" height="112" rx="14" />
+  <rect class="sheen" x="2" y="6" width="896" height="112" rx="14" />
+  <line x1="16" y1="7" x2="884" y2="7" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1" />
 
   <!-- Animated Avatar Ring -->
-  <circle class="ring" cx="54" cy="62" r="30" fill="none" stroke="url(#ringGrad)" stroke-width="2.2" stroke-dasharray="12 6" />
-  <circle cx="54" cy="62" r="24" fill="#14213d" stroke="#2F81F7" stroke-opacity="0.45" />
-  <text x="54" y="69" text-anchor="middle" style="font:800 22px/1 'Inter',sans-serif; fill:#ffffff;">D</text>
-  <circle cx="75" cy="81" r="5" fill="#0f172a" />
-  <circle cx="75" cy="81" r="3.5" fill="#22c55e" />
-  <circle class="dot-pulse" cx="75" cy="81" r="3.5" fill="#22c55e" />
+  <circle class="ring" cx="54" cy="62" r="30" fill="none" stroke="url(#ringGrad)" stroke-width="2" stroke-dasharray="12 6" />
+  <circle cx="54" cy="62" r="24" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.35)" />
+  <text x="54" y="69" text-anchor="middle" style="font:800 21px/1 'Plus Jakarta Sans',sans-serif; fill:#ffffff;">H</text>
+  <circle cx="75" cy="81" r="5" fill="#18181b" />
+  <circle cx="75" cy="81" r="3.5" fill="#ffffff" />
+  <circle class="dot-pulse" cx="75" cy="81" r="3.5" fill="#ffffff" />
 
   <!-- Contributor Info -->
-  <text x="102" y="46" class="name">Dikxzy</text>
-  <rect x="164" y="31" width="128" height="20" rx="10" fill="#14213d" stroke="#2F81F7" stroke-opacity="0.4" />
-  <text x="176" y="44" class="role" style="fill:#38bdf8; font-size:10.5px;">Creator &amp; Maintainer</text>
+  <text x="102" y="46" class="name">Hardika Pinanta</text>
+  <rect x="234" y="31" width="136" height="20" rx="10" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.28)" />
+  <text x="247" y="45" class="role" style="fill:#ffffff; font-size:10.5px;">Creator &amp; Maintainer</text>
 
   <text x="102" y="69" class="handle">@graciaslaputa-creator</text>
-  <text x="102" y="90" class="role">Frontend Developer · UI/UX Designer · Brand Identity</text>
+  <text x="102" y="90" class="role">Designer &amp; Frontend Developer · Batam, Indonesia</text>
 
-  <!-- Mini Animated Contribution Grid -->
+  <!-- Mini Animated Contribution Grid (Monochrome Glass) -->
   <g transform="translate(520, 40)">
-    <rect x="0" y="0" width="10" height="10" rx="2.5" fill="#1e3a5f" />
-    <rect class="ca" x="14" y="0" width="10" height="10" rx="2.5" fill="#2F81F7" />
-    <rect x="28" y="0" width="10" height="10" rx="2.5" fill="#1e3a5f" />
-    <rect class="cb" x="42" y="0" width="10" height="10" rx="2.5" fill="#38bdf8" />
-    <rect x="56" y="0" width="10" height="10" rx="2.5" fill="#2F81F7" opacity="0.65" />
-    <rect class="ca" x="70" y="0" width="10" height="10" rx="2.5" fill="#38bdf8" />
+    <rect x="0" y="0" width="10" height="10" rx="2.5" fill="rgba(255,255,255,0.14)" />
+    <rect class="ca" x="14" y="0" width="10" height="10" rx="2.5" fill="#ffffff" />
+    <rect x="28" y="0" width="10" height="10" rx="2.5" fill="rgba(255,255,255,0.14)" />
+    <rect class="cb" x="42" y="0" width="10" height="10" rx="2.5" fill="#ffffff" />
+    <rect x="56" y="0" width="10" height="10" rx="2.5" fill="rgba(255,255,255,0.45)" />
+    <rect class="ca" x="70" y="0" width="10" height="10" rx="2.5" fill="#ffffff" />
 
-    <rect class="cb" x="0" y="14" width="10" height="10" rx="2.5" fill="#2F81F7" />
-    <rect x="14" y="14" width="10" height="10" rx="2.5" fill="#38bdf8" opacity="0.8" />
-    <rect class="ca" x="28" y="14" width="10" height="10" rx="2.5" fill="#2F81F7" />
-    <rect x="42" y="14" width="10" height="10" rx="2.5" fill="#1e3a5f" />
-    <rect class="cb" x="56" y="14" width="10" height="10" rx="2.5" fill="#38bdf8" />
-    <rect x="70" y="14" width="10" height="10" rx="2.5" fill="#2F81F7" opacity="0.7" />
+    <rect class="cb" x="0" y="14" width="10" height="10" rx="2.5" fill="#ffffff" />
+    <rect x="14" y="14" width="10" height="10" rx="2.5" fill="rgba(255,255,255,0.65)" />
+    <rect class="ca" x="28" y="14" width="10" height="10" rx="2.5" fill="#ffffff" />
+    <rect x="42" y="14" width="10" height="10" rx="2.5" fill="rgba(255,255,255,0.14)" />
+    <rect class="cb" x="56" y="14" width="10" height="10" rx="2.5" fill="#ffffff" />
+    <rect x="70" y="14" width="10" height="10" rx="2.5" fill="rgba(255,255,255,0.5)" />
 
-    <rect x="0" y="28" width="10" height="10" rx="2.5" fill="#1e3a5f" />
-    <rect class="ca" x="14" y="28" width="10" height="10" rx="2.5" fill="#38bdf8" />
-    <rect x="28" y="28" width="10" height="10" rx="2.5" fill="#2F81F7" opacity="0.6" />
-    <rect class="cb" x="42" y="28" width="10" height="10" rx="2.5" fill="#2F81F7" />
-    <rect x="56" y="28" width="10" height="10" rx="2.5" fill="#1e3a5f" />
-    <rect class="ca" x="70" y="28" width="10" height="10" rx="2.5" fill="#38bdf8" />
+    <rect x="0" y="28" width="10" height="10" rx="2.5" fill="rgba(255,255,255,0.14)" />
+    <rect class="ca" x="14" y="28" width="10" height="10" rx="2.5" fill="#ffffff" />
+    <rect x="28" y="28" width="10" height="10" rx="2.5" fill="rgba(255,255,255,0.4)" />
+    <rect class="cb" x="42" y="28" width="10" height="10" rx="2.5" fill="#ffffff" />
+    <rect x="56" y="28" width="10" height="10" rx="2.5" fill="rgba(255,255,255,0.14)" />
+    <rect class="ca" x="70" y="28" width="10" height="10" rx="2.5" fill="#ffffff" />
   </g>
 
   <!-- Interactive Profile CTA Pill -->
   <g transform="translate(656, 42)">
-    <rect x="0" y="0" width="214" height="40" rx="10" fill="#14213d" stroke="#2F81F7" stroke-opacity="0.6" />
-    <text x="24" y="24" class="btn">VIEW GITHUB PROFILE</text>
-    <path class="arrow" d="M184 20 h12 m-4 -4 l4 4 l-4 4" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="0" y="0" width="214" height="40" rx="10" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.4)" />
+    <text x="26" y="24" class="btn">VIEW GITHUB PROFILE</text>
+    <path class="arrow" d="M184 20 h12 m-4 -4 l4 4 l-4 4" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   </g>
 </svg>
