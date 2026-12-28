@@ -10,25 +10,10 @@ I design brands and interfaces, then build them in code: fast, conversion-focuse
 
 [Visit Titik Rancang Studio](https://titikrancangstudio.site) · Open for freelance web, UI/UX and brand identity work
 
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="">
-</p>
-
 ## Landing pages
 
 <p align="center">
-  <img src="./assets/landing-pages-showcase.svg" width="100%" alt="Landing pages showcase across Transport, Creative, Education and Maritime">
-</p>
-
-| Field | Projects |
-| :--- | :--- |
-| **Transport, rental and travel** | Gloria Transindo<br>Shift Transport Batam<br>Queen Trans Batam<br>Rentgowai<br>DRC Rentcar Batam<br>RW Transport<br>Castello Travel |
-| **Creative and design** | [Titik Rancang Studio](https://titikrancangstudio.site)<br>Meva Agency |
-| **Education and beauty** | Nima Academy<br>Kiky Beauty Studio |
-| **Maritime** | PT Putra Anambas Shipping |
-
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="">
+  <img src="./assets/landing-pages-showcase.svg" width="100%" alt="Landing pages: Gloria Transindo, Shift Transport Batam, Queen Trans Batam, Rentgowai, DRC Rentcar Batam, RW Transport, Castello Travel, Titik Rancang Studio, Meva Agency, Nima Academy, Kiky Beauty Studio, PT Putra Anambas Shipping">
 </p>
 
 ## Web apps and tools
@@ -44,35 +29,10 @@ I design brands and interfaces, then build them in code: fast, conversion-focuse
 A full-stack COGS calculator with PDF and Excel export. Built with Next.js, Tailwind CSS and MongoDB Atlas, deployed on Netlify.
 </details>
 
-<details open>
-<summary><b>Custom Rental Invoice Generator</b>: invoicing in the browser</summary>
-<br>
-
-<p align="center">
-  <img src="./assets/app-invoice-gen.svg" width="100%" alt="Custom Rental Invoice Generator animated preview">
-</p>
-
-Calculates Rupiah totals as you type, with tax gross-up toggles and a digital signature and stamp overlay.
-</details>
-
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="">
-</p>
-
 ## Studios
 
 <p align="center">
   <img src="./assets/studios-showcase.svg" width="100%" alt="Studios showcase: iLife Studio, Sticky Studio, Titik Rancang Studio">
-</p>
-
-| Studio | What it does |
-| :--- | :--- |
-| **iLife Studio** | Corporate website redesign and digital transformation |
-| **Sticky Studio** | Web development, brand identity, packaging and print |
-| **Titik Rancang Studio** | Architecture, interior and spatial design (Batam and Lampung) |
-
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="">
 </p>
 
 ## Tools
@@ -107,6 +67,20 @@ Calculates Rupiah totals as you type, with tax gross-up toggles and a digital si
 </p>
 
 Websites are also deployed with cPanel.
+
+## Contributors
+
+<p align="center">
+  <a href="https://github.com/graciaslaputa-creator">
+    <img src="./assets/contributors-showcase.svg" width="100%" alt="Contributor: Dikxzy (@graciaslaputa-creator)">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/graciaslaputa-creator">GitHub Profile</a> ·
+  <a href="https://github.com/graciaslaputa-creator?tab=repositories">Repositories</a> ·
+  <a href="https://titikrancangstudio.site">Titik Rancang Studio</a>
+</p>
 
 <p align="center">
   <img src="./assets/footer-wave.svg" width="100%" alt="Crafted with code and design - Dikxzy">
