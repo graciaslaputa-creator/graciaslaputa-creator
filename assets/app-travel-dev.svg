@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 120" width="100%" role="img" aria-label="Travel Dev animated preview">
+  <defs>
+    <style>
+      .title { font: 700 14px/1.2 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #f8fafc; }
+      .sub { font: 500 11.5px/1.2 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #94a3b8; }
+      .pill { font: 600 10.5px/1 'JetBrains Mono', ui-monospace, monospace; fill: #cbd5e1; }
+      @keyframes bar1 { 0%, 100% { height: 22px; y: 54px; } 50% { height: 42px; y: 34px; } }
+      @keyframes bar2 { 0%, 100% { height: 38px; y: 38px; } 50% { height: 24px; y: 52px; } }
+      @keyframes bar3 { 0%, 100% { height: 30px; y: 46px; } 50% { height: 48px; y: 28px; } }
+      @keyframes bounceArrow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(3px); } }
+      .b1 { animation: bar1 3.2s ease-in-out infinite; }
+      .b2 { animation: bar2 3.2s ease-in-out infinite 0.4s; }
+      .b3 { animation: bar3 3.2s ease-in-out infinite 0.8s; }
+      .arrow { animation: bounceArrow 1.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="4" width="858" height="112" rx="12" fill="#0f172a" stroke="#1e3a5f" stroke-width="1.2" />
+
+  <!-- Animated COGS Bar Chart -->
+  <rect x="20" y="20" width="86" height="80" rx="8" fill="#14213d" stroke="#2F81F7" stroke-opacity="0.3" />
+  <rect class="b1" x="34" y="54" width="12" height="22" rx="3" fill="#2F81F7" />
+  <rect class="b2" x="54" y="38" width="12" height="38" rx="3" fill="#38bdf8" />
+  <rect class="b3" x="74" y="46" width="12" height="30" rx="3" fill="#60a5fa" />
+  <line x1="28" y1="84" x2="98" y2="84" stroke="#334155" stroke-width="1.5" />
+
+  <!-- Info & Stack -->
+  <text x="128" y="40" class="title">Travel Dev · COGS Calculator</text>
+  <text x="128" y="59" class="sub">Real-time package margin &amp; cost breakdown</text>
+
+  <rect x="128" y="72" width="66" height="22" rx="6" fill="#14213d" stroke="#2F81F7" stroke-opacity="0.35" />
+  <text x="140" y="86" class="pill">Next.js</text>
+  <rect x="202" y="72" width="76" height="22" rx="6" fill="#14213d" stroke="#2F81F7" stroke-opacity="0.35" />
+  <text x="214" y="86" class="pill">Tailwind</text>
+  <rect x="286" y="72" width="74" height="22" rx="6" fill="#14213d" stroke="#2F81F7" stroke-opacity="0.35" />
+  <text x="298" y="86" class="pill">MongoDB</text>
+  <rect x="368" y="72" width="68" height="22" rx="6" fill="#14213d" stroke="#2F81F7" stroke-opacity="0.35" />
+  <text x="380" y="86" class="pill">Netlify</text>
+
+  <!-- Export Badges -->
+  <g transform="translate(650, 32)">
+    <rect x="0" y="0" width="88" height="56" rx="8" fill="#14213d" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="16" y="24" class="pill" style="fill:#38bdf8;">EXPORT</text>
+    <text x="16" y="42" class="title" style="font-size:13px;">PDF</text>
+    <path class="arrow" d="M68 22 v12 m-4 -4 l4 4 l4 -4" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+    <rect x="100" y="0" width="88" height="56" rx="8" fill="#14213d" stroke="#22c55e" stroke-opacity="0.45" />
+    <text x="116" y="24" class="pill" style="fill:#4ade80;">EXPORT</text>
+    <text x="116" y="42" class="title" style="font-size:13px;">Excel</text>
+    <path class="arrow" d="M168 22 v12 m-4 -4 l4 4 l4 -4" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:-0.9s;" />
+  </g>
+</svg>

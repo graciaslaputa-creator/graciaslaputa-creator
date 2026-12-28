@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="100%" role="img" aria-label="Tech stack marquee">
+  <defs>
+    <linearGradient id="edgeFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b132b" stop-opacity="1" />
+      <stop offset="8%" stop-color="#0b132b" stop-opacity="0" />
+      <stop offset="92%" stop-color="#0b132b" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0b132b" stop-opacity="1" />
+    </linearGradient>
+    <clipPath id="marqueeClip">
+      <rect x="0" y="4" width="900" height="48" rx="10" />
+    </clipPath>
+    <style>
+      .tag { font: 600 11.5px/1 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; fill: #e2e8f0; }
+      .pill { fill: #14213d; stroke: #2F81F7; stroke-opacity: 0.35; }
+      @keyframes marquee {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-960px); }
+      }
+      .track { animation: marquee 22s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#marqueeClip)">
+    <rect x="0" y="4" width="900" height="48" rx="10" fill="#0b132b" />
+    <g class="track">
+      <!-- Set 1 (width 960) -->
+      <rect class="pill" x="12" y="14" width="76" height="28" rx="14" /><text x="30" y="32" class="tag">React</text>
+      <rect class="pill" x="100" y="14" width="88" height="28" rx="14" /><text x="118" y="32" class="tag">Next.js</text>
+      <rect class="pill" x="200" y="14" width="106" height="28" rx="14" /><text x="218" y="32" class="tag">TypeScript</text>
+      <rect class="pill" x="318" y="14" width="94" height="28" rx="14" /><text x="336" y="32" class="tag">Tailwind</text>
+      <rect class="pill" x="424" y="14" width="84" height="28" rx="14" /><text x="442" y="32" class="tag">Node.js</text>
+      <rect class="pill" x="520" y="14" width="88" height="28" rx="14" /><text x="538" y="32" class="tag">Laravel</text>
+      <rect class="pill" x="620" y="14" width="88" height="28" rx="14" /><text x="638" y="32" class="tag">MongoDB</text>
+      <rect class="pill" x="720" y="14" width="76" height="28" rx="14" /><text x="738" y="32" class="tag">Figma</text>
+      <rect class="pill" x="808" y="14" width="140" height="28" rx="14" /><text x="826" y="32" class="tag">After Effects</text>
+
+      <!-- Set 2 (duplicate for seamless loop) -->
+      <rect class="pill" x="972" y="14" width="76" height="28" rx="14" /><text x="990" y="32" class="tag">React</text>
+      <rect class="pill" x="1060" y="14" width="88" height="28" rx="14" /><text x="1078" y="32" class="tag">Next.js</text>
+      <rect class="pill" x="1160" y="14" width="106" height="28" rx="14" /><text x="1178" y="32" class="tag">TypeScript</text>
+      <rect class="pill" x="1278" y="14" width="94" height="28" rx="14" /><text x="1296" y="32" class="tag">Tailwind</text>
+      <rect class="pill" x="1384" y="14" width="84" height="28" rx="14" /><text x="1402" y="32" class="tag">Node.js</text>
+      <rect class="pill" x="1480" y="14" width="88" height="28" rx="14" /><text x="1498" y="32" class="tag">Laravel</text>
+      <rect class="pill" x="1580" y="14" width="88" height="28" rx="14" /><text x="1598" y="32" class="tag">MongoDB</text>
+      <rect class="pill" x="1680" y="14" width="76" height="28" rx="14" /><text x="1698" y="32" class="tag">Figma</text>
+      <rect class="pill" x="1768" y="14" width="140" height="28" rx="14" /><text x="1786" y="32" class="tag">After Effects</text>
+    </g>
+    <rect x="0" y="4" width="900" height="48" fill="url(#edgeFade)" />
+  </g>
+</svg>

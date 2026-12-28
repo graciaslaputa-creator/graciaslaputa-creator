@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 142" width="100%" role="img" aria-label="Studios: iLife Studio, Sticky Studio, Titik Rancang Studio">
+  <defs>
+    <style>
+      .card { fill: #0f172a; stroke: #1e3a5f; stroke-width: 1.2; }
+      .name { font: 700 15px/1.2 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #f8fafc; }
+      .desc { font: 500 11.5px/1.4 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #94a3b8; }
+      @keyframes borderPulse {
+        0%, 100% { stroke: #1e3a5f; }
+        50% { stroke: #38bdf8; }
+      }
+      @keyframes orbit {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes swatchSlide {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes archDraw {
+        0% { stroke-dashoffset: 64; }
+        50%, 85% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 64; }
+      }
+      .s1 { animation: borderPulse 5s ease-in-out infinite; }
+      .s2 { animation: borderPulse 5s ease-in-out infinite 1.6s; }
+      .s3 { animation: borderPulse 5s ease-in-out infinite 3.2s; }
+      .orbit { transform-origin: 34px 40px; animation: orbit 7s linear infinite; }
+      .swatch { animation: swatchSlide 2.6s ease-in-out infinite; }
+      .arch { stroke-dasharray: 64; animation: archDraw 4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- iLife Studio -->
+  <g>
+    <rect class="card s1" x="2" y="6" width="286" height="130" rx="12" />
+    <rect x="18" y="24" width="32" height="32" rx="8" fill="#14213d" stroke="#2F81F7" stroke-opacity="0.4" />
+    <circle class="orbit" cx="34" cy="40" r="9" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="18 10" />
+    <circle cx="34" cy="40" r="3" fill="#2F81F7" />
+    <text x="18" y="78" class="name">iLife Studio</text>
+    <text x="18" y="98" class="desc">Corporate website redesign &amp;</text>
+    <text x="18" y="114" class="desc">digital transformation</text>
+  </g>
+
+  <!-- Sticky Studio -->
+  <g>
+    <rect class="card s2" x="307" y="6" width="286" height="130" rx="12" />
+    <rect x="323" y="24" width="32" height="32" rx="8" fill="#14213d" stroke="#2F81F7" stroke-opacity="0.4" />
+    <rect x="331" y="34" width="12" height="14" rx="2" fill="#2F81F7" opacity="0.7" />
+    <rect class="swatch" x="336" y="30" width="12" height="14" rx="2" fill="#38bdf8" />
+    <text x="323" y="78" class="name">Sticky Studio</text>
+    <text x="323" y="98" class="desc">Web development, brand identity,</text>
+    <text x="323" y="114" class="desc">packaging and print</text>
+  </g>
+
+  <!-- Titik Rancang Studio -->
+  <g>
+    <rect class="card s3" x="612" y="6" width="286" height="130" rx="12" />
+    <rect x="628" y="24" width="32" height="32" rx="8" fill="#14213d" stroke="#2F81F7" stroke-opacity="0.4" />
+    <path class="arch" d="M634 48 L634 36 L644 30 L654 36 L654 48 Z" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="round" />
+    <text x="628" y="78" class="name">Titik Rancang Studio</text>
+    <text x="628" y="98" class="desc">Architecture, interior &amp; spatial</text>
+    <text x="628" y="114" class="desc">design (Batam and Lampung)</text>
+  </g>
+</svg>

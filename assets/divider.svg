@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="100%" role="presentation">
+  <defs>
+    <linearGradient id="lineBase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2F81F7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#2F81F7" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#2F81F7" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="beamClip">
+      <rect x="0" y="10" width="900" height="4" />
+    </clipPath>
+    <style>
+      @keyframes sweep {
+        0% { transform: translateX(-220px); }
+        100% { transform: translateX(920px); }
+      }
+      .beam { animation: sweep 3.6s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="0" y="11" width="900" height="2" fill="url(#lineBase)" />
+  <g clip-path="url(#beamClip)">
+    <rect class="beam" x="0" y="11" width="200" height="2" fill="url(#pulseBeam)" />
+  </g>
+  <circle cx="450" cy="12" r="3" fill="#2F81F7" />
+</svg>
