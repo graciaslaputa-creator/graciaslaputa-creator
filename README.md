@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Dikxzy, Batam, Indonesia">
+  <img src="./assets/banner.jpg" width="100%" alt="Hardika Pinanta - Designer and Frontend Developer">
 </p>
 
 <p align="center">
