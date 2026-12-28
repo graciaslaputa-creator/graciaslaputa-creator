@@ -78,16 +78,13 @@ Websites are also deployed with cPanel.
 
 <p align="center">
   <a href="https://github.com/graciaslaputa-creator">
-    <img src="https://github-readme-stats.vercel.app/api?username=graciaslaputa-creator&show_icons=true&bg_color=FAF8F3&title_color=18181B&text_color=52525B&icon_color=18181B&border_color=D6D3CB&border_radius=14" height="170" alt="GitHub Stats">
-  </a>
-  <a href="https://github.com/graciaslaputa-creator?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=graciaslaputa-creator&layout=compact&bg_color=FAF8F3&title_color=18181B&text_color=52525B&border_color=D6D3CB&border_radius=14" height="170" alt="Top Languages">
+    <img src="./assets/github-stats.svg" width="100%" alt="GitHub Statistics and Top Languages">
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/graciaslaputa-creator/graciaslaputa-creator">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=graciaslaputa-creator&repo=graciaslaputa-creator&bg_color=FAF8F3&title_color=18181B&text_color=52525B&icon_color=18181B&border_color=D6D3CB&border_radius=14" alt="Pinned Repository">
+    <img src="./assets/pinned-repo.svg" width="100%" alt="Pinned Repository: graciaslaputa-creator">
   </a>
 </p>
 

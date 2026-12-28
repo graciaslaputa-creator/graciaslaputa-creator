@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" width="100%" role="img" aria-label="GitHub Statistics and Top Languages">
+  <defs>
+    <linearGradient id="ivoryGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F3" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#EFECE4" stop-opacity="0.92" />
+    </linearGradient>
+    <linearGradient id="glassSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.45" />
+    </linearGradient>
+    <style>
+      .card { fill: url(#ivoryGlass); stroke: #D6D3CB; stroke-width: 1.2; }
+      .sheen { fill: url(#glassSheen); }
+      .title { font: 700 14px/1.2 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #18181B; }
+      .label { font: 500 12px/1.2 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #52525B; }
+      .val { font: 700 13px/1.2 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #18181B; }
+      .pill { fill: rgba(255,255,255,0.68); stroke: #D6D3CB; stroke-width: 1; }
+      @keyframes grow1 { 0%, 100% { width: 158px; } 50% { width: 168px; } }
+      @keyframes grow2 { 0%, 100% { width: 128px; } 50% { width: 138px; } }
+      @keyframes grow3 { 0%, 100% { width: 96px; } 50% { width: 106px; } }
+      @keyframes grow4 { 0%, 100% { width: 72px; } 50% { width: 80px; } }
+      .b1 { animation: grow1 3.6s ease-in-out infinite; }
+      .b2 { animation: grow2 3.6s ease-in-out infinite 0.4s; }
+      .b3 { animation: grow3 3.6s ease-in-out infinite 0.8s; }
+      .b4 { animation: grow4 3.6s ease-in-out infinite 1.2s; }
+    </style>
+  </defs>
+
+  <!-- Left Card: Profile & Focus Stats -->
+  <g>
+    <rect class="card" x="2" y="4" width="440" height="168" rx="14" />
+    <rect class="sheen" x="2" y="4" width="440" height="168" rx="14" />
+    <line x1="16" y1="5" x2="428" y2="5" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.2" />
+    <text x="24" y="34" class="title">Developer Overview</text>
+    <text x="172" y="34" class="label">· @graciaslaputa-creator</text>
+
+    <rect class="pill" x="24" y="50" width="188" height="46" rx="10" />
+    <text x="38" y="70" class="label">Landing Pages</text>
+    <text x="38" y="88" class="val">12+ Client Projects</text>
+
+    <rect class="pill" x="228" y="50" width="190" height="46" rx="10" />
+    <text x="242" y="70" class="label">Studios Built With</text>
+    <text x="242" y="88" class="val">3 Design Studios</text>
+
+    <rect class="pill" x="24" y="108" width="188" height="46" rx="10" />
+    <text x="38" y="128" class="label">Primary Stack</text>
+    <text x="38" y="146" class="val">Next.js · Tailwind · TS</text>
+
+    <rect class="pill" x="228" y="108" width="190" height="46" rx="10" />
+    <text x="242" y="128" class="label">Location</text>
+    <text x="242" y="146" class="val">Batam, Indonesia</text>
+  </g>
+
+  <!-- Right Card: Top Languages & Stack Share -->
+  <g>
+    <rect class="card" x="458" y="4" width="440" height="168" rx="14" />
+    <rect class="sheen" x="458" y="4" width="440" height="168" rx="14" />
+    <line x1="472" y1="5" x2="884" y2="5" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.2" />
+    <text x="480" y="34" class="title">Top Languages &amp; Tools</text>
+
+    <!-- Bar 1 -->
+    <text x="480" y="64" class="label">JavaScript / TypeScript</text>
+    <text x="874" y="64" text-anchor="end" class="val">42%</text>
+    <rect x="640" y="54" width="188" height="10" rx="5" fill="#E4E1D8" />
+    <rect class="b1" x="640" y="54" width="158" height="10" rx="5" fill="#18181B" />
+
+    <!-- Bar 2 -->
+    <text x="480" y="92" class="label">CSS / Tailwind CSS</text>
+    <text x="874" y="92" text-anchor="end" class="val">28%</text>
+    <rect x="640" y="82" width="188" height="10" rx="5" fill="#E4E1D8" />
+    <rect class="b2" x="640" y="82" width="128" height="10" rx="5" fill="#3F3F46" />
+
+    <!-- Bar 3 -->
+    <text x="480" y="120" class="label">PHP / Laravel</text>
+    <text x="874" y="120" text-anchor="end" class="val">18%</text>
+    <rect x="640" y="110" width="188" height="10" rx="5" fill="#E4E1D8" />
+    <rect class="b3" x="640" y="110" width="96" height="10" rx="5" fill="#71717A" />
+
+    <!-- Bar 4 -->
+    <text x="480" y="148" class="label">HTML / SVG Motion</text>
+    <text x="874" y="148" text-anchor="end" class="val">12%</text>
+    <rect x="640" y="138" width="188" height="10" rx="5" fill="#E4E1D8" />
+    <rect class="b4" x="640" y="138" width="72" height="10" rx="5" fill="#A1A1AA" />
+  </g>
+</svg>
